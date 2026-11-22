@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: pumoku\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-26 00:46+0000\n"
-"PO-Revision-Date: 2026-10-03 23:05+0200\n"
+"PO-Revision-Date: 2026-11-21 21:54+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
 "Language: ko\n"
@@ -30,9 +30,7 @@ msgid "Scroll back"
 msgstr ""
 
 #: contents/ui/CheckBoardDialog.qml:51
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Reset Game"
+#, kde-format
 msgctxt "@action:button"
 msgid "Reset game"
 msgstr "게임 초기화"
@@ -41,7 +39,7 @@ msgstr "게임 초기화"
 #, kde-format
 msgctxt "@action:button"
 msgid "Close"
-msgstr ""
+msgstr "닫기"
 
 #: contents/ui/CheckBoardDialog.qml:82
 #, kde-format
@@ -120,7 +118,7 @@ msgstr "이 스도쿠를 힌트나 도움 없이 %1단계에 해결했습니다.
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Share"
-msgstr ""
+msgstr "공유"
 
 #: contents/ui/GamePage.qml:59
 #, kde-format
@@ -128,17 +126,13 @@ msgid "Play at sudokuexchange.com"
 msgstr "sudokuexchange.com에서 플레이"
 
 #: contents/ui/GamePage.qml:63
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Set Pencilmarks"
+#, kde-format
 msgctxt "@action:intoolbar, toggle pencilmarks display in sudoku board"
 msgid "Pencilmarks"
-msgstr "연필 마크 설정"
+msgstr "연필 마크"
 
 #: contents/ui/GamePage.qml:75
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Highlight"
+#, kde-format
 msgctxt "@intoolbar, toggle highlight display in sudoku board"
 msgid "Highlight"
 msgstr "강조"
