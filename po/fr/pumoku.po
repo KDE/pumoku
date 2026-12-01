@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: pumoku\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-26 00:46+0000\n"
-"PO-Revision-Date: 2026-09-21 09:29+0200\n"
+"PO-Revision-Date: 2026-11-28 20:25+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -13,45 +13,43 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: contents/ui/CheckBoardDialog.qml:41
 #, kde-format
 msgctxt "@action:button"
 msgid "Show me"
-msgstr ""
+msgstr "Montrez moi"
 
 #: contents/ui/CheckBoardDialog.qml:47
 #, kde-format
 msgctxt "@action:button, undo recursively"
 msgid "Scroll back"
-msgstr ""
+msgstr "Faire défiler en arrière"
 
 #: contents/ui/CheckBoardDialog.qml:51
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Reset Game"
+#, kde-format
 msgctxt "@action:button"
 msgid "Reset game"
-msgstr "Réinitialiser le jeu"
+msgstr "Réinitialiser la partie"
 
 #: contents/ui/CheckBoardDialog.qml:64
 #, kde-format
 msgctxt "@action:button"
 msgid "Close"
-msgstr ""
+msgstr "Fermer"
 
 #: contents/ui/CheckBoardDialog.qml:82
 #, kde-format
 msgid "All is good!"
-msgstr ""
+msgstr "Tout va bien !"
 
 #: contents/ui/CheckBoardDialog.qml:83
 #, kde-format
 msgid "There is an error"
 msgid_plural "There are some errors."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Une erreur est survenue."
+msgstr[1] "Des erreurs sont survenues."
 
 #: contents/ui/FinishDialog.qml:53
 #, kde-format
@@ -82,12 +80,10 @@ msgid "Well done!"
 msgstr "Bien joué !"
 
 #: contents/ui/FinishDialog.qml:77
-#, fuzzy, kde-format
-#| msgctxt "%1 is level name, %2 is step count"
-#| msgid "You finished this %1 Sudoku (with a bit of help) using %2 steps."
+#, kde-format
 msgctxt "%1 is step count"
 msgid "You solved this sudoku (with a bit of help) in %1 steps."
-msgstr "Vous avez terminé ce %1 sudoku (avec un peu d'aide) en %2 étapes."
+msgstr "Vous avez terminé ce sudoku (Avec un peu d'aide) en %1 étapes."
 
 #: contents/ui/FinishDialog.qml:79
 #, kde-format
@@ -108,42 +104,36 @@ msgstr "FÉLICITATIONS !!"
 #: contents/ui/FinishDialog.qml:84
 #, kde-format
 msgid "PURE PERFECTION!!"
-msgstr ""
+msgstr "PURE PERFECTION !"
 
 #: contents/ui/FinishDialog.qml:85
-#, fuzzy, kde-format
-#| msgctxt "%1 is level name, %2 is step count"
-#| msgid "You finished this %1 Sudoku with no hints or help using %2 steps."
+#, kde-format
 msgctxt "%1 is step count"
 msgid "You solved this sudoku with no hints or help in %1 steps."
-msgstr "Vous avez terminé ce %1 sudoku sans aucun indice ou aide en %2 étapes."
+msgstr "Vous avez terminé ce sudoku sans aucun indice ou aide en %1 étapes."
 
 #: contents/ui/GamePage.qml:54
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Share"
-msgstr ""
+msgstr "Partager"
 
 #: contents/ui/GamePage.qml:59
 #, kde-format
 msgid "Play at sudokuexchange.com"
-msgstr ""
+msgstr "Jouez sur le site « sudokuexchange.com »"
 
 #: contents/ui/GamePage.qml:63
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Set Pencilmarks"
+#, kde-format
 msgctxt "@action:intoolbar, toggle pencilmarks display in sudoku board"
 msgid "Pencilmarks"
-msgstr "Mettre des marques"
+msgstr "Crayons surligneurs"
 
 #: contents/ui/GamePage.qml:75
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Highlight"
+#, kde-format
 msgctxt "@intoolbar, toggle highlight display in sudoku board"
 msgid "Highlight"
-msgstr "Surligner"
+msgstr "Mettre en évidence"
 
 #: contents/ui/GamePage.qml:470
 #, kde-format
@@ -167,7 +157,7 @@ msgstr "Astuce"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Check board"
-msgstr ""
+msgstr "Panneau de contrôle"
 
 #: contents/ui/GamePage.qml:503
 #, kde-format
@@ -272,15 +262,7 @@ msgid "Import Sudoku"
 msgstr "Importer un sudoku"
 
 #: contents/ui/Import.qml:37
-#, fuzzy, kde-format
-#| msgctxt "Use en dash for number range"
-#| msgid ""
-#| "Enter or paste a string of 81 characters. 1–9 for given cells, 0 or any "
-#| "single non-numeric character except space will do for blanks cells. "
-#| "PuMoKu will check that the Sudoku is solvable and calculate the level.\n"
-#| "\n"
-#| "Line breaks and spaces are silently removed, so that you can enter one "
-#| "row per-line with some optional whitespace."
+#, kde-format
 msgctxt "Please use UTF character EN DASH (U+2013) for number range"
 msgid ""
 "Enter or paste a string of 81 characters. 1–9 for given cells, 0 or any "
@@ -290,12 +272,13 @@ msgid ""
 "Line breaks and spaces are silently removed, so that you can enter one or "
 "more rows per-line with some optional whitespace."
 msgstr ""
-"Entrez ou collez une chaîne de 81 caractères. 1-9 pour les cellules données, "
-"un caractère non numérique (sauf l'espace) ou 0 correspondra aux cellules "
-"vides. PuMoKu vérifiera que le sudoku est soluble et calculera le niveau.\n"
+"Veuillez saisir ou coller une chaîne de 81 caractères. De 1 à 9 pour les "
+"cellules données, un caractère non numérique (Sauf l'espace) ou 0 "
+"correspondra aux cellules vides. PuMoKu vérifiera que le sudoku est soluble "
+"et calculera le niveau.\n"
 "\n"
-"Les sauts de ligne et les espaces sont supprimés, de sorte que vous pouvez "
-"entrer une rangée par ligne avec des espaces en option."
+"Les sauts de ligne et les espaces sont supprimés. Ainsi, vous pouvez saisir "
+"une ou plusieurs rangées par ligne avec des espaces en option."
 
 #: contents/ui/Import.qml:48
 #, kde-format
@@ -445,7 +428,7 @@ msgstr "Mauvaises valeurs"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Share sudokuexchange.com link"
-msgstr ""
+msgstr "Partagez le lien « sudokuexchange.com »"
 
 #: main.cpp:76
 #, kde-format
