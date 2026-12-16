@@ -1,0 +1,546 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the pumoku package.
+#
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: pumoku\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-26 00:46+0000\n"
+"PO-Revision-Date: 2026-12-15 21:02+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
+"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 25.12.3\n"
+
+#: contents/ui/CheckBoardDialog.qml:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Show me"
+msgstr "Εμφάνιση λαθών"
+
+#: contents/ui/CheckBoardDialog.qml:47
+#, kde-format
+msgctxt "@action:button, undo recursively"
+msgid "Scroll back"
+msgstr "Αναίρεση μέχρι το λάθος"
+
+#: contents/ui/CheckBoardDialog.qml:51
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset game"
+msgstr "Επαναφορά παιχνιδιού"
+
+#: contents/ui/CheckBoardDialog.qml:64
+#, kde-format
+msgctxt "@action:button"
+msgid "Close"
+msgstr "Κλείσιμο"
+
+#: contents/ui/CheckBoardDialog.qml:82
+#, kde-format
+msgid "All is good!"
+msgstr "Όλα σωστά!"
+
+#: contents/ui/CheckBoardDialog.qml:83
+#, kde-format
+msgid "There is an error"
+msgid_plural "There are some errors."
+msgstr[0] "Υπάρχει ένα λάθος"
+msgstr[1] "Υπάρχουν λάθη."
+
+#: contents/ui/FinishDialog.qml:53
+#, kde-format
+msgctxt "@action:button, %1 is level name"
+msgid "Another %1"
+msgstr "Άλλο ένα σουντόκου επιπέδου «%1»"
+
+#: contents/ui/FinishDialog.qml:71
+#, kde-format
+msgid "There is your solution"
+msgstr "Ορίστε η λύση"
+
+#: contents/ui/FinishDialog.qml:72
+#, kde-format
+msgctxt "%1 is step count"
+msgid "You gave in after %1 steps."
+msgstr "Εγκαταλείψατε μετά από %1 βήματα."
+
+#: contents/ui/FinishDialog.qml:73
+#, kde-format
+msgctxt "%1 is hint count"
+msgid "Automatically solved. Hints: %1."
+msgstr "Το σουντόκου λύθηκε αυτόματα. Υποδείξεις: %1."
+
+#: contents/ui/FinishDialog.qml:76 contents/ui/FinishDialog.qml:86
+#, kde-format
+msgid "Well done!"
+msgstr "Μπράβο!"
+
+#: contents/ui/FinishDialog.qml:77
+#, kde-format
+msgctxt "%1 is step count"
+msgid "You solved this sudoku (with a bit of help) in %1 steps."
+msgstr "Λύσατε αυτό το σουντόκου με λίγη βοήθεια σε %1 βήματα."
+
+#: contents/ui/FinishDialog.qml:79
+#, kde-format
+msgid "Auto pencilmarks used."
+msgstr "Χρησιμοποιήθηκαν αυτόματες σημειώσεις."
+
+#: contents/ui/FinishDialog.qml:81
+#, kde-format
+msgctxt "%1 is hint count"
+msgid "Hints: %1."
+msgstr "Υποδείξεις: %1."
+
+#: contents/ui/FinishDialog.qml:84
+#, kde-format
+msgid "CONGRATULATIONS!!"
+msgstr "ΣΥΓΧΑΡΗΤΗΡΙΑ!!"
+
+#: contents/ui/FinishDialog.qml:84
+#, kde-format
+msgid "PURE PERFECTION!!"
+msgstr "ΑΨΟΓΑ!!"
+
+#: contents/ui/FinishDialog.qml:85
+#, kde-format
+msgctxt "%1 is step count"
+msgid "You solved this sudoku with no hints or help in %1 steps."
+msgstr "Λύσατε αυτό το σουντόκου χωρίς υποδείξεις ή βοήθεια σε %1 βήματα."
+
+#: contents/ui/GamePage.qml:54
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Share"
+msgstr "Κοινή χρήση"
+
+#: contents/ui/GamePage.qml:59
+#, kde-format
+msgid "Play at sudokuexchange.com"
+msgstr "Παίξτε στο sudokuexchange.com"
+
+#: contents/ui/GamePage.qml:63
+#, kde-format
+msgctxt "@action:intoolbar, toggle pencilmarks display in sudoku board"
+msgid "Pencilmarks"
+msgstr "Σημειώσεις"
+
+#: contents/ui/GamePage.qml:75
+#, kde-format
+msgctxt "@intoolbar, toggle highlight display in sudoku board"
+msgid "Highlight"
+msgstr "Επισήμανση"
+
+#: contents/ui/GamePage.qml:470
+#, kde-format
+msgctxt "@action:button"
+msgid "Undo"
+msgstr "Αναίρεση"
+
+#: contents/ui/GamePage.qml:480
+#, kde-format
+msgctxt "@action:button"
+msgid "Redo"
+msgstr "Επανάληψη"
+
+#: contents/ui/GamePage.qml:490
+#, kde-format
+msgctxt "@action:button"
+msgid "Hint"
+msgstr "Υπόδειξη"
+
+#: contents/ui/GamePage.qml:496
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Check board"
+msgstr "Έλεγχος πίνακα"
+
+#: contents/ui/GamePage.qml:503
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Solve Cell"
+msgstr "Επίλυση κελιού"
+
+#: contents/ui/GamePage.qml:516
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Set Pencilmarks"
+msgstr "Συμπλήρωση σημειώσεων"
+
+#: contents/ui/GamePage.qml:561
+#, kde-format
+msgctxt "@action:button"
+msgid "Pencil"
+msgstr "Μολύβι"
+
+#: contents/ui/GamePage.qml:571
+#, kde-format
+msgctxt "@action:button"
+msgid "Erase"
+msgstr "Σβήσιμο"
+
+#: contents/ui/GamePage.qml:581
+#, kde-format
+msgctxt "@action:button"
+msgid "Game"
+msgstr "Παιχνίδι"
+
+#: contents/ui/GamePage.qml:587
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Clear Pencilmarks"
+msgstr "Εκκαθάριση σημειώσεων"
+
+#: contents/ui/GamePage.qml:591
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Reset Game"
+msgstr "Επαναφορά παιχνιδιού"
+
+#: contents/ui/GamePage.qml:595
+#, kde-format
+msgctxt "@title:window"
+msgid "Reset Game?"
+msgstr "Επαναφορά παιχνιδιού;"
+
+#: contents/ui/GamePage.qml:596 contents/ui/GamePage.qml:624
+#, kde-format
+msgid "You will lose any changes you have made, this cannot be undone."
+msgstr ""
+"Θα χαθούν όλες οι αλλαγές που κάνατε. Η ενέργεια αυτή δεν μπορεί να "
+"αναιρεθεί."
+
+#: contents/ui/GamePage.qml:605
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Solve Game"
+msgstr "Επίλυση παιχνιδιού"
+
+#: contents/ui/GamePage.qml:609
+#, kde-format
+msgctxt "@title:window"
+msgid "Solve Game?"
+msgstr "Επίλυση παιχνιδιού;"
+
+#: contents/ui/GamePage.qml:610
+#, kde-format
+msgid ""
+"You will lose any changes you have made, this cannot be undone. You can’t "
+"solve the puzzle on your own!"
+msgstr ""
+"Θα χαθούν όλες οι αλλαγές που κάνατε. Η ενέργεια αυτή δεν μπορεί να "
+"αναιρεθεί. Δεν θα μπορείτε πια να λύσετε τον γρίφο μόνοι σας!"
+
+#: contents/ui/GamePage.qml:619
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Give Up"
+msgstr "Εγκατάλειψη"
+
+#: contents/ui/GamePage.qml:623
+#, kde-format
+msgctxt "@title:window"
+msgid "Give Up?"
+msgstr "Εγκατάλειψη παιχνιδιού;"
+
+#: contents/ui/GamePage.qml:675
+#, kde-format
+msgid "Please select a valid cell to solve."
+msgstr "Επιλέξτε ένα έγκυρο κελί για επίλυση."
+
+#: contents/ui/GamePage.qml:678
+#, kde-format
+msgid "Solve"
+msgstr "Επίλυση"
+
+#: contents/ui/Import.qml:13
+#, kde-format
+msgctxt "@title:window"
+msgid "Import Sudoku"
+msgstr "Εισαγωγή σουντόκου"
+
+#: contents/ui/Import.qml:37
+#, kde-format
+msgctxt "Please use UTF character EN DASH (U+2013) for number range"
+msgid ""
+"Enter or paste a string of 81 characters. 1–9 for given cells, 0 or any "
+"single non-numeric character except space will do for blanks cells. PuMoKu "
+"will check that the Sudoku is solvable and calculate the level.\n"
+"\n"
+"Line breaks and spaces are silently removed, so that you can enter one or "
+"more rows per-line with some optional whitespace."
+msgstr ""
+"Πληκτρολογήστε ή επικολλήστε μια συμβολοσειρά 81 χαρακτήρων. Για τα "
+"συμπληρωμένα κελιά χρησιμοποιήστε τα ψηφία 1–9. Για κάθε κενό κελί "
+"χρησιμοποιήστε το 0 ή έναν οποιονδήποτε μη αριθμητικό χαρακτήρα εκτός από το "
+"διάστημα. Το PuMoKu θα ελέγξει αν το σουντόκου λύνεται και θα υπολογίσει τον "
+"βαθμό δυσκολίας.\n"
+"\n"
+"Οι αλλαγές γραμμής και τα διαστήματα αφαιρούνται αυτόματα, οπότε μπορείτε να "
+"γράψετε μία ή περισσότερες σειρές του πίνακα σε κάθε γραμμή και να "
+"προσθέσετε διαστήματα όπου θέλετε."
+
+#: contents/ui/Import.qml:48
+#, kde-format
+msgctxt "@button:title"
+msgid "Save current game"
+msgstr "Αποθήκευση τρέχοντος παιχνιδιού"
+
+#: contents/ui/Import.qml:56
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+#: contents/ui/Import.qml:60
+#, kde-format
+msgctxt "@action:button"
+msgid "Import"
+msgstr "Εισαγωγή"
+
+#: contents/ui/Import.qml:69
+#, kde-format
+msgid ""
+"The provided string is not exactly 81 characters after cleanup. Please amend."
+msgstr ""
+"Μετά την αφαίρεση των διαστημάτων και των αλλαγών γραμμής, η συμβολοσειρά "
+"δεν έχει ακριβώς 81 χαρακτήρες. Διορθώστε τη."
+
+#: contents/ui/MainMenu.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Pumoku Menu"
+msgstr "Μενού PuMoKu"
+
+#: contents/ui/MainMenu.qml:61
+#, kde-format
+msgid "Save game?"
+msgstr "Αποθήκευση παιχνιδιού;"
+
+#: contents/ui/MainMenu.qml:62
+#, kde-format
+msgid "Would you like to save the current game, so it can be continued later?"
+msgstr ""
+"Θέλετε να αποθηκεύσετε το τρέχον παιχνίδι για να το συνεχίσετε αργότερα;"
+
+#: contents/ui/MainMenu.qml:92
+#, kde-format
+msgid "New Sudoku:"
+msgstr "Νέο σουντόκου:"
+
+#: contents/ui/MainMenu.qml:110
+#, kde-format
+msgid "Import or enter:"
+msgstr "Εισαγωγή ή πληκτρολόγηση:"
+
+#: contents/ui/MainMenu.qml:116
+#, kde-format
+msgctxt "@action:button"
+msgid "Import Sudoku …"
+msgstr "Εισαγωγή σουντόκου…"
+
+#: contents/ui/MainMenu.qml:123
+#, kde-format
+msgctxt "@action:button"
+msgid "Enter Sudoku …"
+msgstr "Πληκτρολόγηση σουντόκου…"
+
+#: contents/ui/MainMenu.qml:130
+#, kde-format
+msgctxt "@action:button"
+msgid "Continue:"
+msgstr "Συνέχεια:"
+
+#: contents/ui/Settings.qml:12
+#, kde-format
+msgctxt "@title:window"
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+#: contents/ui/Settings.qml:15
+#, kde-format
+msgctxt "@title"
+msgid "Game"
+msgstr "Παιχνίδι"
+
+#: contents/ui/Settings.qml:20
+#, kde-format
+msgctxt "@option:check"
+msgid "Reset time with game"
+msgstr "Μηδενισμός του χρόνου κατά την επαναφορά του παιχνιδιού"
+
+#: contents/ui/Settings.qml:28
+#, kde-format
+msgctxt "@option:check"
+msgid "Clean up pencil marks when setting a cell value"
+msgstr "Εκκαθάριση των σχετικών σημειώσεων κατά τη συμπλήρωση ενός κελιού"
+
+#: contents/ui/Settings.qml:38
+#, kde-format
+msgctxt "@title"
+msgid "Highlight"
+msgstr "Επισήμανση"
+
+#: contents/ui/Settings.qml:42
+#, kde-format
+msgctxt "@option:check"
+msgid "Houses of a selected cell"
+msgstr "Γραμμή, στήλη και τετράγωνο του επιλεγμένου κελιού"
+
+#: contents/ui/Settings.qml:50
+#, kde-format
+msgctxt "@option:check"
+msgid "Cells with active digit"
+msgstr "Κελιά με το ενεργό ψηφίο"
+
+#: contents/ui/Settings.qml:58
+#, kde-format
+msgctxt "@option:check"
+msgid "Cells with active digit pencilmark"
+msgstr "Κελιά με το ενεργό ψηφίο στις σημειώσεις"
+
+#: contents/ui/Settings.qml:66
+#, kde-format
+msgctxt "@option:check"
+msgid "Logical errors in values"
+msgstr "Λογικά σφάλματα στις τιμές"
+
+#: contents/ui/Settings.qml:74
+#, kde-format
+msgctxt "@option:check"
+msgid "Logical errors in pencilmarks"
+msgstr "Λογικά σφάλματα στις σημειώσεις"
+
+#: contents/ui/Settings.qml:85
+#, kde-format
+msgctxt "@option:check"
+msgid "Erasable cells with eraser active"
+msgstr "Κελιά που μπορούν να σβηστούν όταν είναι ενεργή η γόμα"
+
+#: contents/ui/Settings.qml:93
+#, kde-format
+msgctxt "@option:check"
+msgid "Wrong values"
+msgstr "Λανθασμένες τιμές"
+
+#: contents/ui/ShareAction.qml:30
+#, kde-format
+msgctxt "@title:menu"
+msgid "Share sudokuexchange.com link"
+msgstr "Κοινή χρήση συνδέσμου του sudokuexchange.com"
+
+#: main.cpp:76
+#, kde-format
+msgctxt "@title"
+msgid "PuMoKu"
+msgstr "PuMoKu"
+
+#: main.cpp:80 main.cpp:94
+#, kde-format
+msgid "PuMoKu is a classic Sudoku game, aimed for Plasma Mobile"
+msgstr "Το PuMoKu είναι ένα κλασικό παιχνίδι σουντόκου για το Plasma Mobile"
+
+#: main.cpp:84
+#, kde-format
+msgid "© 2025 KDE Developers"
+msgstr "© 2025 Οι προγραμματιστές του KDE"
+
+#: main.cpp:85
+#, kde-format
+msgctxt "@info:credit"
+msgid "Anders Lund"
+msgstr "Anders Lund"
+
+#: main.cpp:85
+#, kde-format
+msgctxt "@info:credit"
+msgid "Maintainer"
+msgstr "Συντηρητής"
+
+#: main.cpp:86
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Πέτρος Βιδάλης"
+
+#: main.cpp:86
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "pvidalis@gmail.com"
+
+#: qqw.cpp:11
+#, kde-format
+msgid "UNKNOWN"
+msgstr "ΑΓΝΩΣΤΟ"
+
+#: qqw.cpp:11
+#, kde-format
+msgid "Simple"
+msgstr "Απλό"
+
+#: qqw.cpp:11
+#, kde-format
+msgid "Easy"
+msgstr "Εύκολο"
+
+#: qqw.cpp:11
+#, kde-format
+msgid "Intermediate"
+msgstr "Μέτριο"
+
+#: qqw.cpp:11
+#, kde-format
+msgid "Expert"
+msgstr "Για προχωρημένους"
+
+#: qqw.cpp:12
+#, kde-format
+msgid "None"
+msgstr "Κανένας"
+
+#: qqw.cpp:12
+#, kde-format
+msgid "Rotate 90°"
+msgstr "Περιστροφή κατά 90°"
+
+#: qqw.cpp:12
+#, kde-format
+msgid "Rotate 180°"
+msgstr "Περιστροφή κατά 180°"
+
+#: qqw.cpp:12
+#, kde-format
+msgid "Mirror"
+msgstr "Καθρεπτισμός"
+
+#: qqw.cpp:12
+#, kde-format
+msgid "Flip"
+msgstr "Αναστροφή"
+
+#: qqw.cpp:12
+#, kde-format
+msgid "Random"
+msgstr "Τυχαία"
+
+#: qqw.cpp:74
+#, kde-format
+msgid "Looking good. Difficulty:"
+msgstr "Όλα εντάξει. Δυσκολία:"
+
+#: qqw.cpp:77
+#, kde-format
+msgid "The provided Sudoku does not have a unique solution."
+msgstr "Το σουντόκου που δώσατε δεν έχει μοναδική λύση."
+
+#: qqw.cpp:81
+#, kde-format
+msgid "The provided Sudoku is not solvable."
+msgstr "Το σουντόκου που δώσατε δεν έχει λύση."
