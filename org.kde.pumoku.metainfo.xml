@@ -14,6 +14,7 @@
   <name xml:lang="ca-valencia">PuMoKu</name>
   <name xml:lang="cs">PuMoKu</name>
   <name xml:lang="de">PuMoKu</name>
+  <name xml:lang="el">PuMoKu</name>
   <name xml:lang="es">PuMoKu</name>
   <name xml:lang="eu">PuMoKu</name>
   <name xml:lang="fi">PuMoKu</name>
@@ -40,6 +41,7 @@
   <summary xml:lang="ca-valencia">Un joc de Sudoku 9 x 9 clàssic</summary>
   <summary xml:lang="cs">Klasická hra sudoku 9 × 9</summary>
   <summary xml:lang="de">Ein klassisches 9 × 9-Sudoku-Spiel</summary>
+  <summary xml:lang="el">Κλασικό παιχνίδι σουντόκου 9 × 9</summary>
   <summary xml:lang="es">El clásico juego sudoku de 9×9</summary>
   <summary xml:lang="eu">9 × 9ko sudoku joko klasikoa</summary>
   <summary xml:lang="fi">Perinteinen 9 × 9 sudokupeli</summary>
@@ -82,6 +84,7 @@
     <p xml:lang="ca-valencia">PuMoKu és un joc clàssic de resolució de Sudoku 9 x 9 destinat a Plasma Mobile. Ve amb opcions de ressaltat i mètodes d'entrada (tocs) flexibles, pila de desfer completa i més.</p>
     <p xml:lang="cs">PuMoKu je klasická hra na luštění sudoku o rozměrech 9 × 9 určená pro Plasma Mobile. Nabízí flexibilní možnosti zvýrazňování a (dotykové) způsoby zadávání, kompletní zásobník zpětných kroků a další funkce.</p>
     <p xml:lang="de">PuMoKu ist ein für Plasma Mobile optimiertes, klassisches 9 × 9-Sudoku-Spiel. Es bietet flexible Hervorhebungsmöglichkeiten und (Touch-)Eingabemethoden, die Möglichkeit, alle Schritte rückgängig zu machen und vieles mehr.</p>
+    <p xml:lang="el">Το PuMoKu είναι ένα κλασικό παιχνίδι σουντόκου 9 × 9 για το Plasma Mobile. Προσφέρει ευέλικτες επιλογές επισήμανσης και εισαγωγής αριθμών, μεταξύ άλλων και με την αφή, πλήρες ιστορικό αναιρέσεων και πολλά άλλα.</p>
     <p xml:lang="es">PuMoKu es el clásico juego de resolver sudokus de 9×9 para Plasma Móvil. Dispone de funciones de resaltado flexible y métodos de entrada (táctiles), completa pila de deshacer movimientos y mucho más.</p>
     <p xml:lang="eu">PuMoKu Plama Mugikorrerako pentsatuta dagoen 9 × 9ko Sudokuak ebazteko joko klasiko bat da. Nabarmentzeko aukera eta (ukimen) sarrera metodo malguak, pila osoa desegin eta gehiago dakar.</p>
     <p xml:lang="fi">PuMoKu on Plasma Mobileen tarkoitettu perinteinen 9 × 9 sudokunratkaisupeli. Siinä on joustavat korostusominaisuudet ja (kosketus-) syöttämismenetelmät, täysi kumoamismahdollisuus ynnä muuta.</p>
@@ -109,6 +112,7 @@
       <li xml:lang="ca-valencia">Mètode d'entrada: primera cel·la, primer nombre o híbrid</li>
       <li xml:lang="cs">Způsoby zadávání: nejprve buňka, nejprve číslo nebo hybridní</li>
       <li xml:lang="de">Eingabemethoden: Zelle zuerst, Zahl zuerst oder hybrid</li>
+      <li xml:lang="el">Τρόποι εισαγωγής: πρώτα το κελί, πρώτα ο αριθμός ή συνδυασμός των δύο</li>
       <li xml:lang="es">Métodos de entrada: celda primero, número primero o híbrido</li>
       <li xml:lang="eu">Sarrerako metodoak: Gelaxka aurrena, Zenbakia aurrena edo Hibridoa</li>
       <li xml:lang="fi">Syöttämismenetelmät: solu ensin, numero ensin tai hybridi</li>
@@ -135,6 +139,7 @@
       <li xml:lang="ca-valencia">Generador integrat de Sudoku</li>
       <li xml:lang="cs">Vestavěný generátor sudoku</li>
       <li xml:lang="de">Eingebauter Sudoku-Generator</li>
+      <li xml:lang="el">Ενσωματωμένη γεννήτρια σουντόκου</li>
       <li xml:lang="es">Generador de sudokus integrado</li>
       <li xml:lang="eu">Sudoku sortzailean barnean eraikia</li>
       <li xml:lang="fi">Sisään rakennettu sudokunluoja</li>
@@ -161,6 +166,7 @@
       <li xml:lang="ca-valencia">Desfer automàtic quan es repetix la mateixa acció</li>
       <li xml:lang="cs">Automatické vrácení zpět při opakování stejné akce</li>
       <li xml:lang="de">Automatisches Rückgängigmachen, wenn die gleiche Aktion wiederholt wird</li>
+      <li xml:lang="el">Αυτόματη αναίρεση όταν επαναλαμβάνεται η ίδια ενέργεια</li>
       <li xml:lang="es">Deshacer automáticamente cuando se repite la misma acción</li>
       <li xml:lang="eu">Automatikoki desegin ekintza bera errepikatzen denean</li>
       <li xml:lang="fi">Automaattinen kumoaminen saman toiminnon toistuttua</li>
@@ -191,6 +197,7 @@
       <caption xml:lang="ca-valencia">Partida de PuMoKu</caption>
       <caption xml:lang="cs">Hra PuMoKu</caption>
       <caption xml:lang="de">PuMoKu-Spiel</caption>
+      <caption xml:lang="el">Παιχνίδι PuMoKu</caption>
       <caption xml:lang="es">Juego PuMoKu</caption>
       <caption xml:lang="eu">PuMoKu jokoa</caption>
       <caption xml:lang="fi">PuMoKu-peli</caption>
