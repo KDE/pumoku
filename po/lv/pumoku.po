@@ -1,0 +1,543 @@
+# Latvian translation for pumoku.
+# This file is distributed under the same license as the pumoku package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pumoku\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-26 00:46+0000\n"
+"PO-Revision-Date: 2026-12-20 13:07+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: contents/ui/CheckBoardDialog.qml:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Show me"
+msgstr "Parādīt"
+
+#: contents/ui/CheckBoardDialog.qml:47
+#, kde-format
+msgctxt "@action:button, undo recursively"
+msgid "Scroll back"
+msgstr "Atritināt"
+
+#: contents/ui/CheckBoardDialog.qml:51
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset game"
+msgstr "Atiestatīt spēli"
+
+#: contents/ui/CheckBoardDialog.qml:64
+#, kde-format
+msgctxt "@action:button"
+msgid "Close"
+msgstr "Aizvērt"
+
+#: contents/ui/CheckBoardDialog.qml:82
+#, kde-format
+msgid "All is good!"
+msgstr "Viss ir labi!"
+
+#: contents/ui/CheckBoardDialog.qml:83
+#, kde-format
+msgid "There is an error"
+msgid_plural "There are some errors."
+msgstr[0] "Ir kļūda"
+msgstr[1] "Ir dažas kļūdas."
+msgstr[2] "Ir dažas kļūdas."
+
+#: contents/ui/FinishDialog.qml:53
+#, kde-format
+msgctxt "@action:button, %1 is level name"
+msgid "Another %1"
+msgstr "Vēl vienu: %1"
+
+#: contents/ui/FinishDialog.qml:71
+#, kde-format
+msgid "There is your solution"
+msgstr "Lūk, Jūsu atrisinājums"
+
+#: contents/ui/FinishDialog.qml:72
+#, kde-format
+msgctxt "%1 is step count"
+msgid "You gave in after %1 steps."
+msgstr "Jūs padevāties pēc %1 soļiem."
+
+#: contents/ui/FinishDialog.qml:73
+#, kde-format
+msgctxt "%1 is hint count"
+msgid "Automatically solved. Hints: %1."
+msgstr "Atrisināts automātiski. Padomi: %1."
+
+#: contents/ui/FinishDialog.qml:76 contents/ui/FinishDialog.qml:86
+#, kde-format
+msgid "Well done!"
+msgstr "Labi padarīts!"
+
+#: contents/ui/FinishDialog.qml:77
+#, kde-format
+msgctxt "%1 is step count"
+msgid "You solved this sudoku (with a bit of help) in %1 steps."
+msgstr "Jūs atrisinājāt šo sudoku (ar nelielu palīdzību) %1 soļos."
+
+#: contents/ui/FinishDialog.qml:79
+#, kde-format
+msgid "Auto pencilmarks used."
+msgstr "Izmantotas automātiskās zīmuļa atzīmes."
+
+#: contents/ui/FinishDialog.qml:81
+#, kde-format
+msgctxt "%1 is hint count"
+msgid "Hints: %1."
+msgstr "Padomi: %1."
+
+#: contents/ui/FinishDialog.qml:84
+#, kde-format
+msgid "CONGRATULATIONS!!"
+msgstr "APSVEICAM!!"
+
+#: contents/ui/FinishDialog.qml:84
+#, kde-format
+msgid "PURE PERFECTION!!"
+msgstr "TĪRĀ PILNĪBA!!"
+
+#: contents/ui/FinishDialog.qml:85
+#, kde-format
+msgctxt "%1 is step count"
+msgid "You solved this sudoku with no hints or help in %1 steps."
+msgstr "Jūs atrisinājāt šo sudoku bez padomiem un palīdzības %1 soļos."
+
+#: contents/ui/GamePage.qml:54
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Share"
+msgstr "Kopīgot"
+
+#: contents/ui/GamePage.qml:59
+#, kde-format
+msgid "Play at sudokuexchange.com"
+msgstr "Spēlēt vietnē sudokuexchange.com"
+
+#: contents/ui/GamePage.qml:63
+#, kde-format
+msgctxt "@action:intoolbar, toggle pencilmarks display in sudoku board"
+msgid "Pencilmarks"
+msgstr "Zīmuļa atzīmes"
+
+#: contents/ui/GamePage.qml:75
+#, kde-format
+msgctxt "@intoolbar, toggle highlight display in sudoku board"
+msgid "Highlight"
+msgstr "Izcelšana"
+
+#: contents/ui/GamePage.qml:470
+#, kde-format
+msgctxt "@action:button"
+msgid "Undo"
+msgstr "Atsaukt"
+
+#: contents/ui/GamePage.qml:480
+#, kde-format
+msgctxt "@action:button"
+msgid "Redo"
+msgstr "Atkārtot"
+
+#: contents/ui/GamePage.qml:490
+#, kde-format
+msgctxt "@action:button"
+msgid "Hint"
+msgstr "Padoms"
+
+#: contents/ui/GamePage.qml:496
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Check board"
+msgstr "Pārbaudīt laukumu"
+
+#: contents/ui/GamePage.qml:503
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Solve Cell"
+msgstr "Atrisināt šūnu"
+
+#: contents/ui/GamePage.qml:516
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Set Pencilmarks"
+msgstr "Iestatīt zīmuļa atzīmes"
+
+#: contents/ui/GamePage.qml:561
+#, kde-format
+msgctxt "@action:button"
+msgid "Pencil"
+msgstr "Zīmulis"
+
+#: contents/ui/GamePage.qml:571
+#, kde-format
+msgctxt "@action:button"
+msgid "Erase"
+msgstr "Dzēst"
+
+#: contents/ui/GamePage.qml:581
+#, kde-format
+msgctxt "@action:button"
+msgid "Game"
+msgstr "Spēle"
+
+#: contents/ui/GamePage.qml:587
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Clear Pencilmarks"
+msgstr "Notīrīt zīmuļa atzīmes"
+
+#: contents/ui/GamePage.qml:591
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Reset Game"
+msgstr "Atiestatīt spēli"
+
+#: contents/ui/GamePage.qml:595
+#, kde-format
+msgctxt "@title:window"
+msgid "Reset Game?"
+msgstr "Atiestatīt spēli?"
+
+#: contents/ui/GamePage.qml:596 contents/ui/GamePage.qml:624
+#, kde-format
+msgid "You will lose any changes you have made, this cannot be undone."
+msgstr "Jūs zaudēsiet visas veiktās izmaiņas, un to nevarēs atsaukt."
+
+#: contents/ui/GamePage.qml:605
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Solve Game"
+msgstr "Atrisināt spēli"
+
+#: contents/ui/GamePage.qml:609
+#, kde-format
+msgctxt "@title:window"
+msgid "Solve Game?"
+msgstr "Atrisināt spēli?"
+
+#: contents/ui/GamePage.qml:610
+#, kde-format
+msgid ""
+"You will lose any changes you have made, this cannot be undone. You can’t "
+"solve the puzzle on your own!"
+msgstr ""
+"Jūs zaudēsiet visas veiktās izmaiņas, un to nevarēs atsaukt. Mīklu jūs paši "
+"vairs neatrisināsiet!"
+
+#: contents/ui/GamePage.qml:619
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Give Up"
+msgstr "Padoties"
+
+#: contents/ui/GamePage.qml:623
+#, kde-format
+msgctxt "@title:window"
+msgid "Give Up?"
+msgstr "Padoties?"
+
+#: contents/ui/GamePage.qml:675
+#, kde-format
+msgid "Please select a valid cell to solve."
+msgstr "Lūdzu, izvēlieties derīgu šūnu, ko atrisināt."
+
+#: contents/ui/GamePage.qml:678
+#, kde-format
+msgid "Solve"
+msgstr "Atrisināt"
+
+#: contents/ui/Import.qml:13
+#, kde-format
+msgctxt "@title:window"
+msgid "Import Sudoku"
+msgstr "Importēt sudoku"
+
+#: contents/ui/Import.qml:37
+#, kde-format
+msgctxt "Please use UTF character EN DASH (U+2013) for number range"
+msgid ""
+"Enter or paste a string of 81 characters. 1–9 for given cells, 0 or any "
+"single non-numeric character except space will do for blanks cells. PuMoKu "
+"will check that the Sudoku is solvable and calculate the level.\n"
+"\n"
+"Line breaks and spaces are silently removed, so that you can enter one or "
+"more rows per-line with some optional whitespace."
+msgstr ""
+"Ievadiet vai ielīmējiet 81 rakstzīmes garu virkni: 1–9 dotajām šūnām, "
+"tukšajām šūnām der 0 vai jebkura viena rakstzīme, kas nav cipars un nav "
+"atstarpe. PuMoKu pārbaudīs, vai sudoku ir atrisināms, un aprēķinās tā "
+"līmeni.\n"
+"\n"
+"Rindu pārnesumi un atstarpes tiek klusi izņemtas, tāpēc katrā rindā var "
+"ievadīt vienu vai vairākas sudoku rindas, pēc izvēles ar atstarpēm."
+
+#: contents/ui/Import.qml:48
+#, kde-format
+msgctxt "@button:title"
+msgid "Save current game"
+msgstr "Saglabāt pašreizējo spēli"
+
+#: contents/ui/Import.qml:56
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Atcelt"
+
+#: contents/ui/Import.qml:60
+#, kde-format
+msgctxt "@action:button"
+msgid "Import"
+msgstr "Importēt"
+
+#: contents/ui/Import.qml:69
+#, kde-format
+msgid ""
+"The provided string is not exactly 81 characters after cleanup. Please amend."
+msgstr ""
+"Pēc attīrīšanas norādītā virkne nav tieši 81 rakstzīmi gara. Lūdzu, "
+"izlabojiet."
+
+#: contents/ui/MainMenu.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Pumoku Menu"
+msgstr "PuMoKu izvēlne"
+
+#: contents/ui/MainMenu.qml:61
+#, kde-format
+msgid "Save game?"
+msgstr "Saglabāt spēli?"
+
+#: contents/ui/MainMenu.qml:62
+#, kde-format
+msgid "Would you like to save the current game, so it can be continued later?"
+msgstr "Vai vēlaties saglabāt pašreizējo spēli, lai to varētu turpināt vēlāk?"
+
+#: contents/ui/MainMenu.qml:92
+#, kde-format
+msgid "New Sudoku:"
+msgstr "Jauns sudoku:"
+
+#: contents/ui/MainMenu.qml:110
+#, kde-format
+msgid "Import or enter:"
+msgstr "Importēt vai ievadīt:"
+
+#: contents/ui/MainMenu.qml:116
+#, kde-format
+msgctxt "@action:button"
+msgid "Import Sudoku …"
+msgstr "Importēt sudoku …"
+
+#: contents/ui/MainMenu.qml:123
+#, kde-format
+msgctxt "@action:button"
+msgid "Enter Sudoku …"
+msgstr "Ievadīt sudoku …"
+
+#: contents/ui/MainMenu.qml:130
+#, kde-format
+msgctxt "@action:button"
+msgid "Continue:"
+msgstr "Turpināt:"
+
+#: contents/ui/Settings.qml:12
+#, kde-format
+msgctxt "@title:window"
+msgid "Settings"
+msgstr "Iestatījumi"
+
+#: contents/ui/Settings.qml:15
+#, kde-format
+msgctxt "@title"
+msgid "Game"
+msgstr "Spēle"
+
+#: contents/ui/Settings.qml:20
+#, kde-format
+msgctxt "@option:check"
+msgid "Reset time with game"
+msgstr "Atiestatīt laiku kopā ar spēli"
+
+#: contents/ui/Settings.qml:28
+#, kde-format
+msgctxt "@option:check"
+msgid "Clean up pencil marks when setting a cell value"
+msgstr "Notīrīt zīmuļa atzīmes, iestatot šūnas vērtību"
+
+#: contents/ui/Settings.qml:38
+#, kde-format
+msgctxt "@title"
+msgid "Highlight"
+msgstr "Izcelšana"
+
+#: contents/ui/Settings.qml:42
+#, kde-format
+msgctxt "@option:check"
+msgid "Houses of a selected cell"
+msgstr "Izvēlētās šūnas rinda, kolonna un bloks"
+
+#: contents/ui/Settings.qml:50
+#, kde-format
+msgctxt "@option:check"
+msgid "Cells with active digit"
+msgstr "Šūnas ar aktīvo ciparu"
+
+#: contents/ui/Settings.qml:58
+#, kde-format
+msgctxt "@option:check"
+msgid "Cells with active digit pencilmark"
+msgstr "Šūnas ar aktīvā cipara zīmuļa atzīmi"
+
+#: contents/ui/Settings.qml:66
+#, kde-format
+msgctxt "@option:check"
+msgid "Logical errors in values"
+msgstr "Loģiskas kļūdas vērtībās"
+
+#: contents/ui/Settings.qml:74
+#, kde-format
+msgctxt "@option:check"
+msgid "Logical errors in pencilmarks"
+msgstr "Loģiskas kļūdas zīmuļa atzīmēs"
+
+#: contents/ui/Settings.qml:85
+#, kde-format
+msgctxt "@option:check"
+msgid "Erasable cells with eraser active"
+msgstr "Dzēšamās šūnas, kad aktīva dzēšgumija"
+
+#: contents/ui/Settings.qml:93
+#, kde-format
+msgctxt "@option:check"
+msgid "Wrong values"
+msgstr "Nepareizas vērtības"
+
+#: contents/ui/ShareAction.qml:30
+#, kde-format
+msgctxt "@title:menu"
+msgid "Share sudokuexchange.com link"
+msgstr "Kopīgot sudokuexchange.com saiti"
+
+#: main.cpp:76
+#, kde-format
+msgctxt "@title"
+msgid "PuMoKu"
+msgstr "PuMoKu"
+
+#: main.cpp:80 main.cpp:94
+#, kde-format
+msgid "PuMoKu is a classic Sudoku game, aimed for Plasma Mobile"
+msgstr "PuMoKu ir klasiska sudoku spēle, kas paredzēta Plasma Mobile"
+
+#: main.cpp:84
+#, kde-format
+msgid "© 2025 KDE Developers"
+msgstr "© 2025 KDE izstrādātāji"
+
+#: main.cpp:85
+#, kde-format
+msgctxt "@info:credit"
+msgid "Anders Lund"
+msgstr "Anders Lund"
+
+#: main.cpp:85
+#, kde-format
+msgctxt "@info:credit"
+msgid "Maintainer"
+msgstr "Uzturētājs"
+
+#: main.cpp:86
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#: main.cpp:86
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#: qqw.cpp:11
+#, kde-format
+msgid "UNKNOWN"
+msgstr "NEZINĀMS"
+
+#: qqw.cpp:11
+#, kde-format
+msgid "Simple"
+msgstr "Vienkāršs"
+
+#: qqw.cpp:11
+#, kde-format
+msgid "Easy"
+msgstr "Viegls"
+
+#: qqw.cpp:11
+#, kde-format
+msgid "Intermediate"
+msgstr "Vidējs"
+
+#: qqw.cpp:11
+#, kde-format
+msgid "Expert"
+msgstr "Eksperts"
+
+#: qqw.cpp:12
+#, kde-format
+msgid "None"
+msgstr "Nav"
+
+#: qqw.cpp:12
+#, kde-format
+msgid "Rotate 90°"
+msgstr "Pagriezt par 90°"
+
+#: qqw.cpp:12
+#, kde-format
+msgid "Rotate 180°"
+msgstr "Pagriezt par 180°"
+
+#: qqw.cpp:12
+#, kde-format
+msgid "Mirror"
+msgstr "Spoguļot"
+
+#: qqw.cpp:12
+#, kde-format
+msgid "Flip"
+msgstr "Apgriezt"
+
+#: qqw.cpp:12
+#, kde-format
+msgid "Random"
+msgstr "Nejauši"
+
+#: qqw.cpp:74
+#, kde-format
+msgid "Looking good. Difficulty:"
+msgstr "Izskatās labi. Grūtība:"
+
+#: qqw.cpp:77
+#, kde-format
+msgid "The provided Sudoku does not have a unique solution."
+msgstr "Norādītajam sudoku nav viena vienīga atrisinājuma."
+
+#: qqw.cpp:81
+#, kde-format
+msgid "The provided Sudoku is not solvable."
+msgstr "Norādītais sudoku nav atrisināms."
