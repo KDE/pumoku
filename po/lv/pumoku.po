@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: pumoku\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-26 00:46+0000\n"
-"PO-Revision-Date: 2026-12-20 13:07+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -64,7 +64,7 @@ msgstr "Vēl vienu: %1"
 #: contents/ui/FinishDialog.qml:71
 #, kde-format
 msgid "There is your solution"
-msgstr "Lūk, Jūsu atrisinājums"
+msgstr "Lūk, jūsu atrisinājums"
 
 #: contents/ui/FinishDialog.qml:72
 #, kde-format
@@ -281,7 +281,7 @@ msgstr ""
 "atstarpe. PuMoKu pārbaudīs, vai sudoku ir atrisināms, un aprēķinās tā "
 "līmeni.\n"
 "\n"
-"Rindu pārnesumi un atstarpes tiek klusi izņemtas, tāpēc katrā rindā var "
+"Rindu pārnesumi un atstarpes tiek klusi noņemtas, tāpēc katrā rindā var "
 "ievadīt vienu vai vairākas sudoku rindas, pēc izvēles ar atstarpēm."
 
 #: contents/ui/Import.qml:48
